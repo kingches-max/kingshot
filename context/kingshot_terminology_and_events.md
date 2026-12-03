@@ -63,7 +63,7 @@
 | :--- | :--- | :--- |
 | **영웅 룰렛** | Roulette Hero | **다이아 1순위 투자처** (`살로` 졸업 완료 ➔ 2세대 `조이` 대기) |
 | **영웅의 전당** | Hall of Heroes | 용맹의 증표(다이아 구매 가)로 세대 영웅 명함·조각 교환 (2세대 `마린` 해금처) |
-| **샴페인 시장** | Champagne Fair | 잉여 교범·조각을 쿠폰으로 환전해 `전용무기 부속품`·`망치`·`보석 재료` 교환 (`레어 탐험 교범` 세이브처) |
+| **샴페인 시장** | Champagne Fair | 3회차 최강 영주 직후 월간 2일 오픈 — 잉여 `레어 탐험 교범(2)`·만성 초과 조각(`레어 6·에픽 10·전설 100~300`)을 축제 교환권(영구 이월 `⭕`)으로 환전해 `S2 부속품`·`보석 매뉴얼`·`망치`·`설계 스케치` 교환 |
 | **사라진 유적** | Eternity's Reach | 격주 화요일 30분 개인 채굴 전장 — `영주 보석` 재료 핵심 수급 ([eternitys_reach_strategy.md](./eternitys_reach_strategy.md)) |
 | **황야의 시련** (`사막 시련`) | Desert Trial | 보유 `부러진 발톱`으로 `스케어 울프` 10회(`다이애나` 조각) 미션만 수행 *(발톱 `87개` 충분 — 주머니 목적의 별도 야수 사냥 불필요)* |
 | **해적의 보물** | Buccaneer Bounty | 상세 마스터플랜: **[`buccaneer_bounty_strategy.md`](./buccaneer_bounty_strategy.md)** 참조<br>• **`걸프 특수 훈련` (`7일`)**: **`걸프 비화(₩7,500, 1일 차 구매)`** 고정 ➔ 7일 전일 `일일 미션 6종(가속 1,000분 포함)` 올클리어 (`일 1,400점 + 240열쇠`)<br>• **`해적의 보물` (`1상자 = 60열쇠 = 1점`)**: **`1회차 20점+(19점부터 🌟 황금만, ~1,150열쇠 이월) ➔ 2회차 0상자 완전 존버(~3,500열쇠 이월) ➔ 3회차(2세대 S2 정점, ~6,050열쇠) 100점 [부속품 선택 상자 20개] 폭발!`** *(50점 행운상자 30개 단독 목표 폐기)*<br>• **`보물 상점` (`진주` 이월 불가 ❌)**: **① `영웅 부속품 선택 상자(10진주)` 100% 올인 · ② 마감 자투리(`5~9진주`)만 `단조 망치(5진주)`** |
@@ -80,7 +80,7 @@
 | :--- | :--- | :--- |
 | **자이언트 베어 사냥** | Bear Hunt | 48시간 주기 연맹 보스전 — `A(50%) + B(첸코 50%)` 2부대 집중 ([bear_hunt_strategy.md](./bear_hunt_strategy.md)) |
 | **연맹 총동원** | Alliance Mobilization | 연맹 미션 보드 점수전 — `33장 체제` 및 `주먹(+860)` 선별 ([alliance_mobilization_strategy.md](./alliance_mobilization_strategy.md)) |
-| **연맹 챔피언십** | Alliance Championship | 3라인 대표 1부대(`50:20:30` 스냅샷) 토너먼트 — `금사` 수급 ([alliance_championship_strategy.md](./alliance_championship_strategy.md)) |
+| **연맹 챔피언십** | Alliance Championship | **매주 월~일 고정 주간 이벤트** — 3라인 대표 1부대(`50:22:28` 스냅샷) 토너먼트 · `금사` 수급 ([alliance_championship_strategy.md](./alliance_championship_strategy.md)) |
 | **성검 쟁탈** | Swordland Showdown | 실시간 전장 점령전 — `성검 상점` 보석 매뉴얼·도면 핵심 수급 ([swordland_showdown_strategy.md](./swordland_showdown_strategy.md)) |
 | **바이킹의 약탈** | Viking Vengeance | 20웨이브 방어전 — **외부 `3부대` 전 대열 `1영웅` 단독 + `보·기 100%`(`궁 0%`) + 내 성 `궁병 100%` 잔류** / 치료·보·기병영 수령·보호막·이전 금지 / **`10·20W` 평원 본부(`[SHD]` 공지 `55K · 궁병 금지 · 하워드/고든`)**: **`하워드` + `T8 기병` 최우선(`45~50K`) + 잔여 `T8 보병` = `55K`** (`12/02` 실측 `10W` 궁병 `0킬` · `20W` `T8 기병 8.50배 · 부상 0`!) ([troop_ratio_strategy.md](./troop_ratio_strategy.md)) |
 | **무역 부흥** | Merchant Empire | 마차 호위·약탈 (`비단`, `금사`, `설계 스케치` 수급) |
